@@ -264,7 +264,7 @@ def process_neuro_data(input_file=None, temp_folder=None, results_folder=None,
     # ========== ADD THIS BLOCK (Parameter handling) ==========
     # Use default values if parameters not provided (for backward compatibility)
     if input_file is None:
-        input_file = '/home/s.tesema1/SCO_N6C9_D120/N6C9_Bros_D120_4GL_GLUT_00.brw'  # Updated for server
+        input_file = '/home/s.tesema1/SCO_N6C9_D120/Phase_ScOs_N6C9_d120_Glut_00.brw.brw'  # Updated for server
     if temp_folder is None:
         temp_folder = '/home/s.tesema1/temp_brw'  # Updated for server
     if results_folder is None:

@@ -16,7 +16,7 @@ import pickle
 # Updated to use Glut files and server paths
 EXPERIMENTS = {
     'ISO_Glut': {
-        'file': r'/home/s.tesema1/Phase_ScOs_N6iso_d120_Glut_01_00.brw',
+        'file': r'/home/s.tesema1/Phase_ScOs_N6iso_d120_4Glut_00.brw',
         'name': 'N6ISO_D120_Glut',
         'spike_shape_analysis': True  # Enable spike shape analysis
     },
